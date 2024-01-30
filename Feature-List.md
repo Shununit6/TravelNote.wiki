@@ -27,18 +27,18 @@ A website for users to plan their travels.
 * Logged in users can edit and delete their place list.
 * All users can see the most recent added places.
 
-## 4. Stories or artciles
+## 5. Stories or artciles
 
 * Logged in users can post travel stories or related travel artciles to a selected trip.
 * Logged in users can edit and delete their stories or travel artciles.
 * All users can view stories or articles that are posted.
 
-## 5. Like/Unlike
+## 6. Like/Unlike
 
 * Logged in users can like or unlike a story or an article.
 * All users can view the amount of likes for a story or an article.
 
-## 6. Bonus Features
+## 7. Bonus Features
 
 * Display a live list of the top 10 popular place people want to go.
 * Users can search for related travel articles or trip plans by the name of the place.
