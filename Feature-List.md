@@ -15,7 +15,7 @@ A website for users to plan their travels.
 * Logged-in users can edit and delete their trips.
 * All users can view a sampling of the most recent plans.
 
-## 3. Budget
+## 3. Expenses
 
 * Logged-in users can post different expenses for a selected trip.
 * Logged-in users can edit and delete their expenses.
