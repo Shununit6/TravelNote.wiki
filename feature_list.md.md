@@ -15,23 +15,23 @@ A website for users to plan their travels.
 * Logged-in users can edit and delete their trips.
 * All users can view a sampling of the most recent plans.
 
-## 3. Expenses
-
-* Logged-in users can post different expenses for a selected trip.
-* Logged-in users can edit and delete their expenses.
-* All users can see a percentage chart of others' expenses for a trip.
-
-## 4. Places to go
+## 3. Places to go
 
 * Logged-in users can post places they intend to go.
 * Logged-in users can edit and delete their place list.
 * All users can see the most recently added places.
 
-## 5. Stories or articles
+## 4. Stories or articles
 
 * Logged-in users can post travel stories or related travel articles to a selected trip.
 * Logged-in users can edit and delete their stories or travel articles.
 * All users can view stories or articles that are posted.
+
+## 5. Expenses
+
+* Logged-in users can post different expenses for a selected trip.
+* Logged-in users can edit and delete their expenses.
+* All users can see a percentage chart of others' expenses for a trip.
 
 ## 6. Like/Unlike
 
